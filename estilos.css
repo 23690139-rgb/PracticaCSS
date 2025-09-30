@@ -1,0 +1,118 @@
+#contenedor {
+  width: 1000px;
+  height: 800px;
+  margin: 0 auto;
+}
+
+
+header {
+  display: flex;              
+  align-items: center;        
+  width: 1000px;
+  height: 150px;
+}
+
+#logo {
+  background-color: rgb(227, 180, 255);
+  width: 200px;
+  height: 150px;
+  display: flex;
+  justify-content: center;    
+  align-items: center;
+}
+
+#logo img {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+#slogan {
+  background-color: rgb(253, 208, 215);
+  width: 800px;
+  height: 150px;
+  display: flex;
+  align-items: center;        
+  padding-left: 20px;         
+}
+
+
+#slogan h1 {
+  margin: 0;
+  padding: 50px;
+}
+
+
+nav {
+  clear: both;
+  background-color: rgb(255, 221, 157);
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  margin-right: 15px;
+  color: black;
+  font-weight: bold;
+}
+
+
+aside {
+  background-color: rgb(255, 248, 152);
+  width: 200px;
+  height: 400px;
+  float: left;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+section {
+  background-color: white;
+  width: 800px;
+  height: 400px;
+  float: right;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+
+article h1 {
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+
+footer {
+  clear: both;
+  background-color: rgb(192, 255, 180);
+  color: black;
+  text-align: center;
+  padding: 10px;
+}
+section {
+  background-color: white;
+  width: 800px;
+  min-height: 400px;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-wrap: wrap;           
+  justify-content: center;   
+  gap: 20px;                 
+  text-align: center;
+}
+
+.obra {
+  width: 150px;             
+}
+
+.obra img {
+  display: block;
+  margin: auto;
+  width: 100px;              
+  height: auto;
+  border-radius: 0px;        
+}
+
